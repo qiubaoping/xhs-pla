@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.db
+*.sqlite3
+backend/data/
+backend/media/
+backend/exports/
+web/node_modules/
+web/dist/
+.pytest_cache/
+.DS_Store
+*.log
