@@ -248,6 +248,16 @@ def seed(db: Session) -> dict[str, int]:
 
     topic_ids: list[int] = []
     for hotspot_id, title, angle, hook, why_now, audience, keywords, heat in topic_specs:
+        # Seed must be idempotent: the workbench calls it on every empty-state
+        # page, so a second call must not pile up duplicate topics.
+        existing = (
+            db.query(Topic)
+            .filter(Topic.hotspot_id == hotspot_id, Topic.title == title)
+            .first()
+        )
+        if existing is not None:
+            topic_ids.append(existing.id)
+            continue
         topic = Topic(
             hotspot_id=hotspot_id,
             title=title,
@@ -265,9 +275,19 @@ def seed(db: Session) -> dict[str, int]:
         topic_ids.append(topic.id)
         created["topics"] += 1
 
+    script_title = "开源模型降到三分之一成本，你会改用本地部署吗？"
+    existing_script = (
+        db.query(Script)
+        .filter(Script.topic_id == topic_ids[0], Script.title == script_title)
+        .first()
+    )
+    if existing_script is not None:
+        db.commit()
+        return created
+
     script = Script(
         topic_id=topic_ids[0],
-        title="开源模型降到三分之一成本，你会改用本地部署吗？",
+        title=script_title,
         body=(
             "先说结论：成本降到三分之一，不代表你该马上换。\n\n"
             "真正值得看的是两件事：一是你每周省下多少调用费，二是一旦供应商调价，你还有没有退路。\n\n"
