@@ -6,6 +6,7 @@ venv/
 *.db
 *.sqlite3
 backend/data/
+backend/.probe/
 backend/media/
 backend/exports/
 web/node_modules/
