@@ -110,8 +110,9 @@ docs/          架构说明
 
 ### CI
 
-GitHub Actions 工作流定义在 **`.github/ci.yml`**——把它移到 `.github/workflows/ci.yml` 即可启用。
-（当前 GitHub App 授权没有 Workflows 写权限，无法直接提交到 `workflows` 目录。）
+GitHub Actions 工作流在 **`.github/workflows/ci.yml`**：push 到 `main` 或提 PR 时自动跑
+后端 `pytest` 与前端 `tsc --noEmit && vite build`。
+后端测试会用 ffmpeg 生成占位视频，workflow 里已安装 ffmpeg。
 
 ## 后续路线
 
