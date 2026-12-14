@@ -29,6 +29,11 @@ class Settings(BaseSettings):
     video_resolution: str = "768P"
     video_ratio: str = "9:16"
 
+    # Hotspots older than this are dropped: a Xiaohongshu post about a
+    # three-week-old launch has no traffic left to win.
+    hotspot_max_age_days: int = 14
+    hotspot_max_items_per_source: int = 120
+
     work_dir: str = "./data"
     media_dir: str = "./media"
     export_dir: str = "./exports"

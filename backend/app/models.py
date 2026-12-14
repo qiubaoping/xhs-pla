@@ -34,9 +34,18 @@ class Hotspot(Base):
     keywords: Mapped[list] = mapped_column(JSON, default=list)
     tags: Mapped[list] = mapped_column(JSON, default=list)
     status: Mapped[str] = mapped_column(String(16), default="new", index=True)
+    # Plain back-reference column, not a ForeignKey: topics already own a FK to hotspots,
+    # and adding the reverse FK would create a circular constraint SQLAlchemy cannot resolve.
     topic_id: Mapped[int | None] = mapped_column(Integer, default=None)
 
-    topic: Mapped[Topic | None] = relationship(back_populates="hotspot", foreign_keys=[topic_id])
+    topic: Mapped[Topic | None] = relationship(
+        "Topic",
+        primaryjoin="Topic.id == foreign(Hotspot.topic_id)",
+        foreign_keys="Hotspot.topic_id",
+        uselist=False,
+        viewonly=True,
+        overlaps="hotspot",
+    )
 
 
 class Topic(Base):
@@ -58,7 +67,9 @@ class Topic(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime, default=utcnow)
     updated_at: Mapped[datetime] = mapped_column(DateTime, default=utcnow, onupdate=utcnow)
 
-    hotspot: Mapped[Hotspot | None] = relationship(back_populates="topic", foreign_keys=[hotspot_id])
+    hotspot: Mapped[Hotspot | None] = relationship(
+        "Hotspot", foreign_keys="Topic.hotspot_id", uselist=False, overlaps="topic"
+    )
     scripts: Mapped[list[Script]] = relationship(back_populates="topic", cascade="all, delete-orphan")
 
 

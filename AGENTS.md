@@ -60,6 +60,33 @@ POST /publish/packages  body {"script_id":int}                                  
 GET  /publish/packages/{id}/export                                                       -> zip 文件流
 ```
 
+### Provider 注入约定（video 模块必须遵守）
+
+video 模块通过 `backend/app/video/provider.py` 里的 `get_provider()` 工厂拿到 `MediaProvider` 实例，
+**并且 router 必须用 FastAPI 依赖注入它**，不要在函数体里直接实例化：
+
+```python
+# backend/app/video/provider.py
+def get_provider() -> MediaProvider:
+    return MatrixMediaProvider()
+
+# backend/app/api/videos.py
+from ..video.provider import MediaProvider, get_provider
+
+def provider_dep() -> MediaProvider:
+    return get_provider()
+
+ProviderDep = Depends(provider_dep)
+```
+
+这样测试才能用 `app.dependency_overrides[get_provider] = lambda: FakeMediaProvider()` 覆盖，
+**保证测试不联网、不消耗任何额度**。这是硬性要求。
+
+### LLM 注入约定（content 模块必须遵守）
+
+content 模块的 router 用 `backend/app/api/deps.py` 里的 `LLM = Depends(llm_client)` 注入 LLM，
+不要在函数体里直接 `get_llm()`。测试覆盖 `app.dependency_overrides[llm_client] = lambda: MockLLMClient()`。
+
 ### 分镜（Scene）数据结构 —— content 与 video 模块的交接面，最容易出错的地方
 ```python
 class Scene(BaseModel):
