@@ -1,3 +1,0 @@
-file '/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/xhs-pla/backend/.probe/artifact/media/job-1/parts/scene-01.mp4'
-file '/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/xhs-pla/backend/.probe/artifact/media/job-1/parts/scene-02.mp4'
-file '/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/xhs-pla/backend/.probe/artifact/media/job-1/parts/scene-03.mp4'
