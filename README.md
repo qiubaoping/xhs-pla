@@ -99,6 +99,7 @@ docs/          架构说明
 ## 当前状态（2026-12-14 验证）
 
 - 后端 `pytest` **98 项全绿**；前端 `tsc --noEmit && vite build` 通过（94 modules）。
+- GitHub Actions 已启用并跑通（`.github/workflows/ci.yml`，后端 job 在 runner 上装 ffmpeg）。
 - 端到端跑通：热点 → 选题 → 脚本分镜 → 逐镜渲染 → 合成 → 导出 zip（含 video.mp4 /
   cover.jpg / caption.txt / tags.txt / title.txt / 发布说明.md）。
 - 实时探测 **10 个可用源**：OpenAI News、Google DeepMind、Google AI Blog、TechCrunch AI、
