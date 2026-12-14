@@ -27,6 +27,8 @@ import threading
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Protocol, Sequence, runtime_checkable
+from urllib.parse import unquote, urlparse
+from urllib.request import url2pathname
 
 from ..schemas import Scene
 
@@ -707,7 +709,10 @@ class FakeMediaProvider:
         dest = Path(dest_path)
         dest.parent.mkdir(parents=True, exist_ok=True)
         if url.startswith("file://"):
-            source = Path(url[len("file://") :])
+            # A file URI must be decoded with the OS rules, not sliced by hand:
+            # "file:///D:/x" leaves a "/D:/x" remainder on Windows, which Path
+            # reads as "\D:\x" on the current drive and the file is never found.
+            source = Path(url2pathname(unquote(urlparse(url).path)))
         elif url.startswith("http://") or url.startswith("https://"):
             raise MediaProviderError("FakeMediaProvider 不允许联网下载")
         else:
