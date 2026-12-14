@@ -96,6 +96,23 @@ docs/          架构说明
 - 热点内容的保质期约 48 小时，别屯稿。
 - 视频生成是**付费**的（M Plan 周额度或账户余额），批量跑之前先用 1 条试水。
 
+## 当前状态（2026-12-14 验证）
+
+- 后端 `pytest` **98 项全绿**；前端 `tsc --noEmit && vite build` 通过（94 modules）。
+- 端到端跑通：热点 → 选题 → 脚本分镜 → 逐镜渲染 → 合成 → 导出 zip（含 video.mp4 /
+  cover.jpg / caption.txt / tags.txt / title.txt / 发布说明.md）。
+- 实时探测 **10 个可用源**：OpenAI News、Google DeepMind、Google AI Blog、TechCrunch AI、
+  The Verge、arXiv cs.AI/cs.LG、Berkeley AI Research、Hacker News（Algolia）、
+  GitHub Trending、量子位、InfoQ 中文、IT之家、少数派。
+  探活不通过的（Anthropic 无 RSS、Hugging Face、MarkTechPost 403、机器之心/36氪 返回 HTML）已保留在
+  `ingest/sources.py` 里并标注原因，未删除。
+- 单轮采集约 35 秒，落库 180-220 条（14 天时间窗 + AI 相关性过滤后）。
+
+### CI
+
+GitHub Actions 工作流定义在 **`.github/ci.yml`**——把它移到 `.github/workflows/ci.yml` 即可启用。
+（当前 GitHub App 授权没有 Workflows 写权限，无法直接提交到 `workflows` 目录。）
+
 ## 后续路线
 
 - [ ] 小红书开放平台资质通过后，接入官方发笔记 API（publisher 模块，前面的流水线不用动）
