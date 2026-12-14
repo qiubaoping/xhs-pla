@@ -2,7 +2,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useState, type ReactNode } from 'react';
 import { NavLink } from 'react-router-dom';
 
-import { fetchHealth, fetchStyleProfiles, refreshHotspots } from '../api';
+import { API_BASE, fetchHealth, fetchStyleProfiles, refreshHotspots } from '../api';
 import { usePipelineCounts, type PipelineStepKey } from '../hooks/usePipeline';
 import { useStyleProfile } from '../state/StyleContext';
 import {
@@ -183,7 +183,7 @@ export function TopBar() {
           <div className="mx-auto flex w-full max-w-[1680px] flex-wrap items-center gap-2 px-3 py-2 text-xs text-rose-200 sm:px-5">
             <strong className="font-semibold">后端未连接</strong>
             <span className="text-rose-200/80">
-              无法访问 http://127.0.0.1:8000/api，请先启动 FastAPI 服务（uvicorn app.main:app --port 8000）。
+              无法访问后端接口（{API_BASE}/health），请确认 FastAPI 服务正在运行。
             </span>
             <Button size="xs" variant="danger" onClick={() => void health.refetch()}>
               重新检测
