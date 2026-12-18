@@ -1,0 +1,21 @@
+{
+    "prompt":  "subject_definitions:\n\u003cSubject 1\u003e: Xiao Shen, an adult woman character in a refined Japanese anime illustration style, referenced from \u003cPicture 1\u003e (full-body front view: deep-sea blue long wavy hair fading to light sea blue, blue eyes, lateral whale-fin ears, a curved ahoge on top of the head, white lace headband, aqua bow, navy long-sleeved dress with a white whale-pattern apron, dark blue Mary Jane shoes), \u003cPicture 2\u003e (eye close-up: ocean-blue irises) and \u003cPicture 3\u003e (close-up of the fin ear and the aqua bow). The reference images define her identity, hair, ears, headband, bow and clothing only.\n\nsummary:\n[reference generation] A single shot of \u003cSubject 1\u003e waking up in bed on a winter morning. She lies on her side under a purple plaid quilt, a phone glow sweeps over her lashes, her fin ear twitches, her eyes open a thin slit, close again, then open suddenly and turn toward the phone at the lower left. No dialogue.\n\nretention_analysis:\n\u003cSubject 1\u003e: fully_preserved — identity, hair colour, fin ears, ahoge, lace headband, aqua bow and navy dress with the white whale apron are kept from the reference images, and her body proportion stays the refined adult anime proportion of the reference rather than a chibi proportion.\n\ndetailed_description:\nRefined Japanese hand-drawn cel animation with clean line art, soft watercolor background, warm winter morning sunlight entering from the left, snow falling outside the window, a light-wood apartment bedroom. Vertical framing.\n\n[Shot 1] Extreme close-up at pillow height on an 85mm lens, shallow depth of field, the camera pushing in slowly by about a hand\u0027s width. \u003cSubject 1\u003e lies on her side with her cheek pressed into a soft white pillow, the purple plaid quilt pulled up to the tip of her nose, eyes closed, breathing evenly so that her chest and the quilt rise and fall slightly. A faint cold phone glow from the lower left of the frame sweeps across her eyelashes and cheek. Her left fin ear twitches once and the curved ahoge follows. Her eyelids lift a thin slit, then close again from tiredness. After a short pause her eyes open suddenly and the blue irises turn toward the lower left where the phone is. Her hair shifts slightly with the head movement and settles. The shot ends holding on her expression as she looks at the phone. No text, speech bubbles, panel borders, page numbers or watermark anywhere in the frame, and no other character appears.\n\noverall_soundscape:\nA quiet bedroom with soft even breathing and a light rustle of fabric against the pillow. No speech.\n\nnon_diegetic_music:\nN/A\n",
+    "model":  "MiniMax-H3",
+    "duration":  5,
+    "resolution":  "768P",
+    "ratio":  "9:16",
+    "reference_images":  [
+                             {
+                                 "url":  "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-18/2f3a9e29-dcfe-46ee-9587-d9c159a5b054.png",
+                                 "mime_type":  "image/png"
+                             },
+                             {
+                                 "url":  "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-18/6279fa9c-e9b3-4c29-8a25-fdcf6faab681.png",
+                                 "mime_type":  "image/png"
+                             },
+                             {
+                                 "url":  "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-18/c38d1794-2298-4295-a463-5770ae3051be.png",
+                                 "mime_type":  "image/png"
+                             }
+                         ]
+}

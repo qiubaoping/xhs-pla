@@ -1,0 +1,53 @@
+{
+  "id": "gemini",
+  "name": "Gemini 星猫导演 · 哈基米",
+  "appearance": "蓝紫长卷发、双丸子、粉紫发尾、三角猫耳、蓬松长猫尾。正面画面左眼玫粉、右眼琥珀金，金边四芒星发夹。紫金星纹短裙、宽袖、白褶边、厚底鞋。Q 版保留异瞳与星夹。",
+  "personality": "看到东西先想镜头，能把停电变成皮影戏。最怕大家礼貌地说“挺好的”，越紧张越爱追加特效。兴奋时尾尖绕圈，失落时猫耳先垂下来。常用动词开场，语速快，偶尔自己打断自己。",
+  "quote": "“停！别擦那滴雨。把灯挪过来一点……看，整座城都在里面了！”",
+  "behavior": "意见被否决时会争取试拍十秒，回放不好看就亲手剪掉。",
+  "images": {
+    "front": "anime/front.png",
+    "back": "anime/back.png",
+    "work": "anime/work.png",
+    "leisure": "anime/magic.png",
+    "joy": "chibi/joy.png",
+    "flustered": "expressions/flustered.png",
+    "sheet": "reference/sheet.png",
+    "detailSheet": "reference/details.png"
+  },
+  "story": {
+    "wish": "想拍一部三个人同时出镜的电影。她翻遍几年的素材才发现，自己只在玻璃反光里露过脸。",
+    "habit": "收工后多录十秒，专门收藏大家以为关机后发出的笑声。",
+    "tell": "被敷衍时笑得更响，尾尖却忽然停住。真正开心时反而忘了喊停。",
+    "growth": "学会把相机交出去，允许别人拍下她没准备好的样子。",
+    "bondA": "小深用杯碟垫平歪掉的三脚架。她把这套装置叫作“海平面稳定器”。",
+    "bondB": "小白只肯当一次场记，后来每次开拍都带着同一块场记板。",
+    "keepsake": "月亮旅行箱里始终留着一格空位，装下一趟旅途中捡到的第一件小东西。"
+  },
+  "details": {
+    "eyes": {
+      "label": "玫粉与琥珀异瞳",
+      "path": "details/eyes.png"
+    },
+    "ear": {
+      "label": "猫耳与四芒星发夹",
+      "path": "details/ear.png"
+    },
+    "clasp": {
+      "label": "星形链扣",
+      "path": "details/clasp.png"
+    },
+    "sleeve": {
+      "label": "星纹喇叭袖",
+      "path": "details/sleeve.png"
+    },
+    "tail": {
+      "label": "渐变猫尾",
+      "path": "details/tail.png"
+    },
+    "case": {
+      "label": "月亮旅行箱",
+      "path": "details/case.png"
+    }
+  }
+}

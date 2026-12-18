@@ -1,0 +1,19 @@
+subject_definitions:
+<Subject 1>: Xiao Shen, an adult woman character in a refined Japanese anime illustration style, referenced from <Picture 1> (full-body front view: deep-sea blue long wavy hair fading to light sea blue, blue eyes, lateral whale-fin ears, a curved ahoge on top of the head, white lace headband, aqua bow, navy long-sleeved dress with a white whale-pattern apron, a wide forked whale tail, dark blue Mary Jane shoes). The reference image defines her identity, hair, ears, headband, bow, clothing and tail only.
+
+summary:
+[reference generation] A single shot at the apartment entryway. <Subject 1> walks in through the door carrying a transparent drink carrier with three sealed milk tea cups, looks down at them, then slowly raises her eyes to the camera with her fin ears drooping, and says one short line.
+
+retention_analysis:
+<Subject 1>: fully_preserved — identity, hair colour, fin ears, ahoge, lace headband, aqua bow, navy dress with the white whale apron, forked whale tail and shoes are kept from the reference image, and her body proportion stays the refined adult anime proportion of the reference rather than a chibi proportion.
+
+detailed_description:
+Refined Japanese hand-drawn cel animation with clean line art, soft watercolor background, warm winter daylight in a light-wood apartment entryway. Vertical framing.
+
+[Shot 1] Static medium shot on a 35mm lens from inside the entryway looking toward the door. <Subject 1> walks in through the doorway carrying a transparent drink carrier in one hand; three sealed milk tea cups inside it sway slightly with her steps, and the door closes slowly behind her. She looks down at the milk tea, then slowly raises her eyes to look straight into the camera, her fin ears drooping, the curved ahoge flattening and her forked whale tail hanging low behind her. <Subject 1> (S1) says in a low, flat voice: <d>[Chinese] 这就……下次了？</d> She holds the final expression for half a second. No text, speech bubbles, panel borders, page numbers or watermark anywhere in the frame, and no other character appears.
+
+overall_soundscape:
+A quiet entryway with two shoe footsteps on the floor, ice clinking inside the cups and a light rustle of the plastic carrier. No other speech.
+
+non_diegetic_music:
+N/A

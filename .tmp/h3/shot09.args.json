@@ -1,0 +1,21 @@
+{
+    "prompt":  "subject_definitions:\n\u003cSubject 1\u003e: Hakimi, an adult woman character in a refined Japanese anime illustration style, referenced from \u003cPicture 1\u003e (full-body front view: blue-violet long wavy hair with two buns and pink-violet tips, triangular cat ears, a long fluffy cat tail, a gold-edged four-pointed star hair clip, a purple-and-gold star-patterned short skirt with wide sleeves and white frills, white slouch socks and purple platform shoes), \u003cPicture 2\u003e (eye close-up: the eye on the left side of the frame is rose pink and the eye on the right side is amber gold) and \u003cPicture 3\u003e (close-up of the cat ear and the four-pointed star hair clip). The reference images define her identity, hair, ears, eyes, hair clip and clothing only.\n\nsummary:\n[reference generation] A single shot of \u003cSubject 1\u003e sitting in bed under a purple plaid quilt when her stomach growls. The camera starts on her waist, tilts up fast to her face as she covers her mouth with both hands, her eyes go wide and her cat ears flatten, and she freezes at the second louder growl.\n\nretention_analysis:\n\u003cSubject 1\u003e: fully_preserved — identity, hair colour, two buns, cat ears, long tail, the pink-left and gold-right eye colours, star hair clip and star-patterned skirt are kept from the reference images, and her body proportion stays the refined adult anime proportion of the reference rather than a chibi proportion.\n\ndetailed_description:\nRefined Japanese hand-drawn cel animation with clean line art, soft watercolor background, warm winter morning sunlight entering from the left, a light-wood apartment bedroom. Vertical framing.\n\n[Shot 1] Close shot on a 50mm lens that begins on the waist of \u003cSubject 1\u003e and tilts up quickly to her face, then holds. She sits in bed with the purple plaid quilt over her stomach and both hands pressing the quilt down. With the first low rumble her stomach pulls in sharply. The camera tilts up as her hands lift from the quilt to cover her mouth, her rose-pink and amber-gold eyes go wide, her cat ears flatten sideways and her long fluffy tail goes rigid. A second, longer rumble sounds and she freezes completely with her mouth still closed behind her hands. Her eye colours are not mirrored. No text, speech bubbles, panel borders, page numbers or watermark anywhere in the frame, and no other character appears.\n\noverall_soundscape:\nA quiet bedroom with two stomach growls, the second one longer and louder than the first, plus a small rustle of the quilt. Her mouth stays closed and she does not speak.\n\nnon_diegetic_music:\nN/A\n",
+    "model":  "MiniMax-H3",
+    "duration":  5,
+    "resolution":  "768P",
+    "ratio":  "9:16",
+    "reference_images":  [
+                             {
+                                 "url":  "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-18/352d4f1c-b058-4e65-a926-3019bffcb5b7.png",
+                                 "mime_type":  "image/png"
+                             },
+                             {
+                                 "url":  "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-18/96a81b7e-1ebd-4b7b-96f2-baab460ec1e7.png",
+                                 "mime_type":  "image/png"
+                             },
+                             {
+                                 "url":  "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp/2026-12-18/0c14bc72-50e9-471f-97e8-8d229abf4c5f.png",
+                                 "mime_type":  "image/png"
+                             }
+                         ]
+}

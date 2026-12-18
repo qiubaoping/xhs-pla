@@ -1,0 +1,21 @@
+{
+    "shot":  "02",
+    "title":  "被窝里的眼睛",
+    "model":  "MiniMax-H3",
+    "duration":  5,
+    "resolution":  "768P",
+    "ratio":  "9:16",
+    "prompt_file":  "docs/video/ep01_三个AI赖床/h3/shot02.txt",
+    "args_file":  "D:\\gitproject\\xhs-pla\\.tmp\\h3\\shot02.args.json",
+    "workflow":  "attempt2_user_authorized",
+    "submission_attempted":  true,
+    "submitted_at_ms":  1797581211517,
+    "provider_task_id":  "475252281758243",
+    "output_file_path":  "videos/第02镜_被窝里的眼睛.mp4",
+    "poller_task_id":  "",
+    "submission_state":  "submitted",
+    "node_id":  "475252916110164",
+    "terminal_status":  "succeeded",
+    "last_query_at_ms":  1797581400968,
+    "delivered":  true
+}

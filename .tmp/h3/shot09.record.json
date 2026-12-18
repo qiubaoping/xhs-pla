@@ -1,0 +1,19 @@
+{
+    "shot":  "09",
+    "title":  "证据确凿",
+    "model":  "MiniMax-H3",
+    "duration":  5,
+    "resolution":  "768P",
+    "ratio":  "9:16",
+    "prompt_file":  "docs/video/ep01_三个AI赖床/h3/shot09.txt",
+    "args_file":  "D:\\gitproject\\xhs-pla\\.tmp\\h3\\shot09.args.json",
+    "workflow":  "attempt2_user_authorized_after_budget_release",
+    "submission_attempted":  true,
+    "submitted_at_ms":  1797581436280,
+    "provider_task_id":  "",
+    "output_file_path":  "videos/第09镜_证据确凿.mp4",
+    "poller_task_id":  "",
+    "terminal_status":  "",
+    "submission_state":  "rejected_402_attempt2",
+    "rejection_reason":  "code 402: remaining M Plan weekly limit and account credits cannot cover this MiniMax-H3 video; task costs 347 credits; no pending holds remaining"
+}

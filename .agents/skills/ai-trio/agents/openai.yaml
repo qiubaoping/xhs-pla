@@ -1,0 +1,4 @@
+interface:
+  display_name: "星潮工作室 · AI 三人组"
+  short_description: "查看蓝鲸女仆、星猫与白龙的拟人图、Q 版和角色性格"
+  default_prompt: "用 $ai-trio 展示三人的形象、性格和代表台词。"

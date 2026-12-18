@@ -1,0 +1,53 @@
+{
+  "id": "deepseek",
+  "name": "DeepSeek 蓝鲸女仆 · 小深",
+  "appearance": "深海蓝长卷发渐变浅海蓝，蓝眼，侧向鳍耳，弯呆毛，白蕾丝发箍和水蓝蝴蝶结。海军蓝长裙、白鲸图案围裙、宽分叉鲸尾。Q 版把鳍耳和弯呆毛放大。",
+  "personality": "习惯从小证据倒推，记得所有人的茶要几分甜。害怕好心办错事，常常把求助拖到最后。被夸时耳鳍压低，鲸尾却会拍响地板。说话短，报出具体数字后停一拍，偶尔特别冷幽默。",
+  "quote": "“我查了三遍。蛋糕确实少了一块。第四遍是为了给你留认错的时间。”",
+  "behavior": "发现自己错了会当场改结论，并把最喜欢的鲸鱼杯借给对方。",
+  "images": {
+    "front": "anime/front.png",
+    "back": "anime/back.png",
+    "work": "anime/work.png",
+    "leisure": "anime/magic.png",
+    "joy": "chibi/joy.png",
+    "flustered": "expressions/flustered.png",
+    "sheet": "reference/sheet.png",
+    "detailSheet": "reference/details.png"
+  },
+  "story": {
+    "wish": "想录下灯塔附近每一艘船的汽笛声。小时候有一艘总在雾里按三短一长回应她，后来再也没听到。",
+    "habit": "开店前把三只杯子的把手转向各自主人的惯用手。轮到自己，常常发现茶已经凉了。",
+    "tell": "说谎时能把数字背得分毫不差，耳鳍却会贴紧头发。",
+    "growth": "终于肯把耳机分给别人，说一句“这一段，陪我听听？”",
+    "bondA": "哈基米把汽笛声做成片头。小深说太吵，却偷偷把它设成了闹钟。",
+    "bondB": "小白在借阅台留了一张空白委托单，等小深第一次为自己的事来求助。",
+    "keepsake": "鲸鱼杯的杯底有三道浅划痕。她每次听完旧录音，就用指尖沿着划痕走一遍。"
+  },
+  "details": {
+    "eyes": {
+      "label": "海浪蓝瞳",
+      "path": "details/eyes.png"
+    },
+    "fin": {
+      "label": "鳍耳与水蓝蝴蝶结",
+      "path": "details/fin.png"
+    },
+    "brooch": {
+      "label": "蓝宝石领结",
+      "path": "details/brooch.png"
+    },
+    "apron": {
+      "label": "鲸纹刺绣围裙",
+      "path": "details/apron.png"
+    },
+    "tail": {
+      "label": "分叉鲸尾与金线裙边",
+      "path": "details/tail.png"
+    },
+    "cup": {
+      "label": "鲸鱼瓷杯",
+      "path": "details/cup.png"
+    }
+  }
+}

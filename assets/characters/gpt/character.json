@@ -1,0 +1,53 @@
+{
+  "id": "gpt",
+  "name": "GPT 白龙档案师 · 小白",
+  "appearance": "银白长卷发带浅藤紫暗部，紫瞳，双螺旋白角、尖耳、淡紫膜翼与白鳞长尾。银色编结花饰、流苏、白色垂袖长礼裙。Q 版缩小翅膀，尾巴卷到脚前。",
+  "personality": "善于听出没说完的话，爱给琐事起庄重的书名。偶尔替朋友安排太多，连休息都列进日程。平时慢声细语，心虚时会用翅膀遮住桌面。认真讲笑话，句尾干净。",
+  "quote": "“今晚的会议只有一项议程。请两位把我从这条打结的尾巴里解出来。”",
+  "behavior": "发生争执时先问当事人想要什么，学着允许别人不按她的计划走。",
+  "images": {
+    "front": "anime/front.png",
+    "back": "anime/back.png",
+    "work": "anime/work.png",
+    "leisure": "anime/magic.png",
+    "joy": "chibi/joy.png",
+    "flustered": "expressions/flustered.png",
+    "sheet": "reference/sheet.png",
+    "detailSheet": "reference/details.png"
+  },
+  "story": {
+    "wish": "想替退潮图书馆写一本不会完结的书。她总担心，写下结局的那天，室友们也要搬走。",
+    "habit": "睡前把当天最喜欢的一句话写在书签背面，夹进明天要读的书。",
+    "tell": "紧张时捻银结的流苏，故作镇定时把尾尖藏在裙摆下，偏偏鳞片会响。",
+    "growth": "第一次把最后一页留白，递给两位室友，自己坐下来等故事发生。",
+    "bondA": "小深总能找出她偷偷改过的值班表。两人约定，谁替别人多值一班，谁就得休一个下午。",
+    "bondB": "哈基米教她对镜头眨眼。练了整晚，她终于学会了同时闭上两只眼睛。",
+    "keepsake": "银结上最长的那根流苏曾被门夹断。两位室友修好后，里面多了一小段蓝线和紫线。"
+  },
+  "details": {
+    "eyes": {
+      "label": "藤紫龙瞳",
+      "path": "details/eyes.png"
+    },
+    "horn": {
+      "label": "螺旋白角",
+      "path": "details/horn.png"
+    },
+    "ear": {
+      "label": "尖耳与编结发饰",
+      "path": "details/ear.png"
+    },
+    "belt": {
+      "label": "银结腰链",
+      "path": "details/belt.png"
+    },
+    "wing": {
+      "label": "淡紫膜翼",
+      "path": "details/wing.png"
+    },
+    "scales": {
+      "label": "珠光尾鳞",
+      "path": "details/scales.png"
+    }
+  }
+}

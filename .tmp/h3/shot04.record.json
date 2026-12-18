@@ -1,0 +1,21 @@
+{
+    "shot":  "04",
+    "title":  "地板有多冷",
+    "model":  "MiniMax-H3",
+    "duration":  5,
+    "resolution":  "768P",
+    "ratio":  "9:16",
+    "prompt_file":  "docs/video/ep01_三个AI赖床/h3/shot04.txt",
+    "args_file":  "D:\\gitproject\\xhs-pla\\.tmp\\h3\\shot04.args.json",
+    "workflow":  "attempt1_user_authorized",
+    "submission_attempted":  true,
+    "submitted_at_ms":  1797581228461,
+    "provider_task_id":  "475252313555517",
+    "output_file_path":  "videos/第04镜_地板有多冷.mp4",
+    "poller_task_id":  "",
+    "submission_state":  "submitted",
+    "node_id":  "475252975625572",
+    "terminal_status":  "succeeded",
+    "last_query_at_ms":  1797581436261,
+    "delivered":  true
+}

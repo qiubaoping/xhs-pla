@@ -1,0 +1,19 @@
+subject_definitions:
+<Subject 1>: Xiao Shen, an adult woman character in a refined Japanese anime illustration style, referenced from <Picture 1> (full-body front view: deep-sea blue long wavy hair fading to light sea blue, blue eyes, lateral whale-fin ears, a curved ahoge on top of the head, white lace headband, aqua bow, navy long-sleeved dress with a white whale-pattern apron, dark blue Mary Jane shoes), <Picture 2> (eye close-up: ocean-blue irises) and <Picture 3> (close-up of the fin ear and the aqua bow). The reference images define her identity, hair, ears, headband, bow and clothing only.
+
+summary:
+[reference generation] A single shot of <Subject 1> waking up in bed on a winter morning. She lies on her side under a purple plaid quilt, a phone glow sweeps over her lashes, her fin ear twitches, her eyes open a thin slit, close again, then open suddenly and turn toward the phone at the lower left. No dialogue.
+
+retention_analysis:
+<Subject 1>: fully_preserved — identity, hair colour, fin ears, ahoge, lace headband, aqua bow and navy dress with the white whale apron are kept from the reference images, and her body proportion stays the refined adult anime proportion of the reference rather than a chibi proportion.
+
+detailed_description:
+Refined Japanese hand-drawn cel animation with clean line art, soft watercolor background, warm winter morning sunlight entering from the left, snow falling outside the window, a light-wood apartment bedroom. Vertical framing.
+
+[Shot 1] Extreme close-up at pillow height on an 85mm lens, shallow depth of field, the camera pushing in slowly by about a hand's width. <Subject 1> lies on her side with her cheek pressed into a soft white pillow, the purple plaid quilt pulled up to the tip of her nose, eyes closed, breathing evenly so that her chest and the quilt rise and fall slightly. A faint cold phone glow from the lower left of the frame sweeps across her eyelashes and cheek. Her left fin ear twitches once and the curved ahoge follows. Her eyelids lift a thin slit, then close again from tiredness. After a short pause her eyes open suddenly and the blue irises turn toward the lower left where the phone is. Her hair shifts slightly with the head movement and settles. The shot ends holding on her expression as she looks at the phone. No text, speech bubbles, panel borders, page numbers or watermark anywhere in the frame, and no other character appears.
+
+overall_soundscape:
+A quiet bedroom with soft even breathing and a light rustle of fabric against the pillow. No speech.
+
+non_diegetic_music:
+N/A
